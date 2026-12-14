@@ -1,0 +1,31 @@
+{
+  "identifier": "org.example.paiban.storekit-demo",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "0.99",
+      "familyShareable": false,
+      "internalID": "demo-pro-1",
+      "localizations": [
+        {
+          "description": "Local StoreKit demo, not a live product.",
+          "displayName": "Demo Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "org.example.paiban.demo.pro.lifetime",
+      "referenceName": "Demo Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
